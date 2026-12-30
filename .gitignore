@@ -1,0 +1,7 @@
+# rien d autre que des videos publiques : pas de code, pas de notes
+*
+!videos/
+!videos/*.mp4
+!README.md
+!.gitignore
+!.gitattributes
